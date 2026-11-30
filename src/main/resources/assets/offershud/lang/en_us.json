@@ -1,0 +1,20 @@
+{
+  "text.autoconfig.offershud.title": "Offers HUD",
+  "text.autoconfig.offershud.option.enabled": "Enabled",
+  "text.autoconfig.offershud.option.ignoreNoProfession": "Ignore villagers who do not have a profession",
+  "text.autoconfig.offershud.option.suppressVillagerHeadRolling": "Suppress villager head rolling",
+  "text.autoconfig.offershud.option.highlightExtremePrices": "Highlight lowest / highest prices",
+  "text.autoconfig.offershud.option.offsetX": "HUD Offset: X",
+  "text.autoconfig.offershud.option.offsetY": "HUD Offset: Y",
+  "text.autoconfig.offershud.option.scale": "HUD Scale",
+  "text.autoconfig.offershud.option.alignment": "HUD Alignment",
+  "text.autoconfig.offershud.option.alignment.TOP_LEFT": "Top Left",
+  "text.autoconfig.offershud.option.alignment.TOP_RIGHT": "Top Right",
+  "text.autoconfig.offershud.option.alignment.BOTTOM_LEFT": "Bottom Left",
+  "text.autoconfig.offershud.option.alignment.BOTTOM_RIGHT": "Bottom Right",
+  "text.autoconfig.offershud.option.editPosition": "Edit HUD Position",
+  "text.autoconfig.offershud.option.editPosition.button": "Edit Position…",
+  "offershud.screen.position.title": "Edit HUD Position",
+  "offershud.screen.position.hint": "Drag the HUD to move it. Arrow keys to nudge (Shift = 10px).",
+  "offershud.screen.position.reset": "Reset"
+}

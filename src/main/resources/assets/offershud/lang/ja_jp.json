@@ -1,0 +1,20 @@
+{
+  "text.autoconfig.offershud.title": "Offers HUD",
+  "text.autoconfig.offershud.option.enabled": "有効",
+  "text.autoconfig.offershud.option.ignoreNoProfession": "無職を無視する",
+  "text.autoconfig.offershud.option.suppressVillagerHeadRolling": "村人の首振りを抑制する",
+  "text.autoconfig.offershud.option.highlightExtremePrices": "最安値・最高値を強調表示",
+  "text.autoconfig.offershud.option.offsetX": "HUDのオフセット: X",
+  "text.autoconfig.offershud.option.offsetY": "HUDのオフセット: Y",
+  "text.autoconfig.offershud.option.scale": "HUDの倍率(大きさ)",
+  "text.autoconfig.offershud.option.alignment": "HUDの基準位置",
+  "text.autoconfig.offershud.option.alignment.TOP_LEFT": "左上",
+  "text.autoconfig.offershud.option.alignment.TOP_RIGHT": "右上",
+  "text.autoconfig.offershud.option.alignment.BOTTOM_LEFT": "左下",
+  "text.autoconfig.offershud.option.alignment.BOTTOM_RIGHT": "右下",
+  "text.autoconfig.offershud.option.editPosition": "HUD位置を編集",
+  "text.autoconfig.offershud.option.editPosition.button": "位置を編集…",
+  "offershud.screen.position.title": "HUD位置の編集",
+  "offershud.screen.position.hint": "HUDをドラッグして移動。矢印キーで微調整(Shiftで10px)。",
+  "offershud.screen.position.reset": "リセット"
+}
